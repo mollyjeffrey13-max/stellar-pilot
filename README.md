@@ -83,5 +83,5 @@ Run `npm run testnet:proof` (script-signed). Then add your own Freighter-approve
 
 | Action | Transaction hash |
 |---|---|
-| XLM payment through Freighter | _not yet recorded_ |
-| USDC payment through Freighter | _not yet recorded_ |
+| XLM payment through Freighter | 56207d1e0022e6f1ddd59edf36f7de199938d9e22023bca9ac1329133bca4116 |
+| USDC payment through Freighter | Not yet tested |
